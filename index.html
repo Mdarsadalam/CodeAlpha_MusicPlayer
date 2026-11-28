@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav class="navbar" id="home">
+
+        <h1>🎧 Music <span>Player</span></h1>
+
+        <div class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#playlist">Playlist</a>
+            <a href="#settings">Settings</a>
+        </div>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search songs..."
+            aria-label="Search songs"
+        >
+
+    </nav>
+
+
+    <!-- Main Music Player -->
+    <main class="player">
+
+        
+        <div class="cover">
+            <div class="cover-circle">
+                <span>♫</span>
+            </div>
+        </div>
+
+
+        <section class="music-section">
+
+            <p class="playing">♫ NOW PLAYING</p>
+
+            <h2 id="title">Midnight Drive</h2>
+
+            <p id="artist">Local Audio</p>
+
+            <!-- Audio -->
+            <audio id="audio"></audio>
+
+          
+            <p id="status" class="status" aria-live="polite"></p>
+
+
+           
+            <div class="progress-area">
+
+                <input
+                    type="range"
+                    id="progress"
+                    min="0"
+                    max="100"
+                    value="0"
+                    aria-label="Song progress"
+                >
+
+                <div class="time">
+                    <span id="current-time">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+
+            </div>
+
+
+            <div class="controls">
+
+                <button id="prev" title="Previous" aria-label="Previous song">
+                    ⏮
+                </button>
+
+                <button id="play" class="play-btn" title="Play" aria-label="Play">
+                    ▶
+                </button>
+
+                <button id="next" title="Next" aria-label="Next song">
+                    ⏭
+                </button>
+
+            </div>
+
+
+            
+            <div class="volume" id="settings">
+
+                <span>🔊 Volume</span>
+
+                <input
+                    type="range"
+                    id="volume"
+                    min="0"
+                    max="1"
+                    step="0.01"
+                    value="0.7"
+                    aria-label="Volume"
+                >
+
+            </div>
+
+
+            <button id="autoplay" class="toggle-btn">
+                Autoplay: ON
+            </button>
+
+        </section>
+
+
+        <section class="playlist-section" id="playlist">
+
+            <h2>♫ My Playlist</h2>
+
+            <ul id="song-list"></ul>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>♪ Music makes life better ♪</p>
+
+        <p class="offline">● Offline Music Supported</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
